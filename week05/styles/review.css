@@ -1,0 +1,14 @@
+
+main {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    border: 1px solid rgb(0 0 0 / 0.3);
+    background-color: rgb(0 0 500 / 0.1);
+    text-align: center;
+    border-radius: 6px;
+    /* color: white; */
+    margin-top: 10%;
+    
+
+}
