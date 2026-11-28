@@ -41,7 +41,6 @@ const products = [
 ];
 
 const select =  document.querySelector("select");
-
 products.forEach((product) => {
     const option = document.createElement("option");
     option.textContent = product.name;
