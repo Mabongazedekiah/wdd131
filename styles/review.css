@@ -4,11 +4,33 @@ main {
     width: 100%;
     margin: 0 auto;
     border: 1px solid rgb(0 0 0 / 0.3);
-    background-color: rgb(0 0 500 / 0.1);
+    background-color: #fff;
     text-align: center;
     border-radius: 6px;
     /* color: white; */
     margin-top: 10%;
-    
+    border-radius: 6px;
+    box-shadow: 0px 10px 30px;
+     font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+}
 
+div {
+    font-weight: 700;
+}
+
+#reviews {
+    color: red;
+}
+
+a button {
+    background-color: navy;
+    color: white;
+    margin-bottom: .5rem;
+}
+
+a button:hover {
+    background-color: forestgreen;
 }
