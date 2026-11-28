@@ -80,6 +80,11 @@ input[type="submit"] {
 
 }
 
+input[type="submit"]:hover{
+    background-color: forestgreen;
+    color: gold;
+}
+
 input:required , select:required {
     border-bottom: 8px solid red;
 }
