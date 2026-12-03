@@ -100,7 +100,7 @@ section p {
 }
 
 #surface{
-    border-top: 2rem solid var(--surface);
+    border-bottom: 2rem solid var(--surface);
     color: var(--text);
 }
 
@@ -110,7 +110,7 @@ section p {
 }
 
 #borders{
-    border-top: 2rem solid var(--borders);
+    border-bottom: 2rem solid var(--borders);
     color: var(--text);
 }
 
