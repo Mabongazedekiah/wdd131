@@ -1,0 +1,10 @@
+/* Media Query */
+@media screen and (max-width: 400px){
+    main {
+        width: 100%;
+    }
+    .grid-container {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
