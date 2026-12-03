@@ -128,5 +128,8 @@ section p {
         width: 90%;
         margin: 0 auto;
     }
-    
+    header, footer {
+        width: 100%;
+        text-align: center;
+    }
 }
