@@ -39,9 +39,15 @@ a{
     text-decoration: none;
 }
 
+#n-posts{
+    color: #159A9C;
+    font-size: 2rem;
+
+}
+
 @media screen and (max-width: 600px){
     div {
-        width: 100%;
+        width: 90%;
         max-width: 400px;
     }
 

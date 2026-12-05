@@ -211,3 +211,89 @@ input:required, textarea:required, select {
 input:required:valid, textarea:required:valid, select:valid {
     border-bottom: 3px solid forestgreen;
 }
+
+/* About styling */
+#s-grad {
+    font-size: 5rem;
+    color: var(--primary-color)
+}
+
+.objective {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+    width: 80%;
+    margin: 1rem auto;
+}
+
+.objective-item {
+    border: 1px solid var(--borders);
+    background-color: var(--surface);
+    border-radius: .5rem;
+    padding: .5rem;
+    box-shadow: 2px 4px 5px rgb(0 0 0/ .1);
+}
+
+.objective .material-symbols-outlined {
+    font-size: 4rem;
+    float: left;
+    margin-right: 1rem;
+    color: var(--secondary-color);
+}
+
+
+.reason {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 80%;
+    margin: 2rem auto;
+    border-radius: .5rem;
+    padding: .5rem;
+    box-shadow: 2px 4px 5px rgb(0 0 0/ .1);
+    padding: 1rem;
+    
+}
+
+.reason .material-symbols-outlined{
+    display: block;
+    color: var(--primary-color);
+    font-size: 3rem;
+    padding: .5rem;
+
+}
+
+.reason h2{
+    grid-column: 1 / span4;
+}
+
+.about-aside {
+    margin: 1rem auto;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--background-color);
+    padding: 1rem;
+    align-items: center;
+    border-radius: .5rem;
+}
+
+.about-aside button {
+    background-color: var(--secondary-color);
+    color: var(--surface);
+    padding: .5rem;
+    width: 100%;
+    border-radius: .5rem;
+    font-size: 1.1rem;
+}
+
+.about-aside button:hover{
+    background-color: forestgreen;
+}
+
+#about {
+    margin-top: .5rem;
+}
+
+.objective p, .reason p, .about-aside p {
+    font-size: 1.2rem;
+}
