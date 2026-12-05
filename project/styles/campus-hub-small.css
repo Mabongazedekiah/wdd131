@@ -57,4 +57,16 @@
     header {
      padding: 1rem;
     }
+
+    form {
+    width: 100%;
+    padding: .3rem;
+    }
+
+    input, textarea, select {
+    width: 96%;
+    max-width: 400px;
+    }
 }
+
+/* sell-an-item */

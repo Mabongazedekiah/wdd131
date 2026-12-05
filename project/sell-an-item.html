@@ -33,9 +33,47 @@
         </ul>
     </nav>
     </header>
-    <main></main>
+    <main>
+        <section class="s-container">
+        <span>
+        <h1>Sell an Item.</h1>
+        <p>Give your items a new home on CampusHub!</p>
+        </span>
+        <span class="material-symbols-outlined" id="s-logo">
+                sell
+        </span>
+        </section>
+        <section>
+            <form action="product.html" method="get">
+                <fieldset>
+                    <legend><h2>Product Information</h2></legend>
+                    <label>Product Name<input type="text" id="name" name="product-name" required placeholder="e.g. HP Laptop"></label>
+                    <label>Category
+                        <select id="category" name="category" required>
+                            <option value="" selected disabled>Select Category</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="books">Books</option>
+                            <option value="furniture">Furniture</option>
+                            <option value="fashion">Fashion</option>
+                        </select>
+                    </label>
+                    <label>Selling Price(Ksh)<input type="number" id="price" name="price" required placeholder="e.g. 1000"></label>
+                    <label>Product Description
+                        <textarea name="description" id="description" required placeholder="Tell us more about your item..." rows="5"></textarea>
+                    </label>
+                    <label>Product Image<input type="file" id="product-image" name="product-image"></label>
+                </fieldset>
+                <fieldset>
+                    <legend><h2>Seller Details</h2></legend>
+                    <label>Your Name<input type="text" id="seller-name" name="seller-name" required></label>
+                    <label>Student Email<input type="email" id="email" name="email" required placeholder="e.g. you@uon.ac.ke"></label>
+                    <label>Contact Number<input type="tel" id="contact" name="contact" required placeholder="e.g. 0712345678"></label>
+                </fieldset>
+                <input type="submit" value="Post Product and Seller Details">
+            </form>
+        </section>
+    </main>
     <footer>
-        
         <nav>
             <ul>
                 <li><p>&copy; <span id="current-year"></span> CampusHub. All rights reserved . <span id="lastmodified"></span></p></li>

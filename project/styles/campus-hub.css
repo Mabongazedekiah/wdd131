@@ -62,6 +62,7 @@ header nav ul a {
     text-decoration: none;
     font-weight: 500;
     display:block;
+    font-size: 1.3rem;
 
 }
 
@@ -126,3 +127,87 @@ footer nav ul li:first-child {
 }
 
 
+/* Sell-an-item.html */
+
+ .s-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--background-color);
+    margin-bottom: 1rem;
+    align-items: center;
+    padding: 1rem;
+ }
+
+ h1 {
+    font-size: 3rem;
+ }
+
+ p {
+    font-size: 1.5rem;
+ }
+
+ #s-logo {
+    font-size: 5rem;
+    color: var(--primary-color)
+ }
+/* form */
+form{
+    width: 70%;
+    margin: 0 auto;
+    border: 2px solid var(--borders);
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--surface);
+    background-color: var(--background-color);
+}
+
+label, input,select, textarea {
+    display: block;
+    margin-left: .5rem;
+}
+
+label, legend {
+    margin-bottom: .8rem;
+}
+
+fieldset {
+    border-radius: .5rem;
+}
+
+legend {
+    margin-right: .5rem;
+    margin-left: .5rem;
+    padding: 0 .5rem;
+}
+
+input, textarea, select {
+    width: 50%;
+    padding: 1rem;
+    font-size: 1.2rem;
+    border-radius: .3rem;
+}
+
+label{
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+input[type="submit"] {
+    margin: .5rem auto;
+    width: 90%;
+    background-color: var(--secondary-color);
+}
+
+input[type="submit"]:hover, input[type="submit"]:active{
+    color: var(--surface);
+    cursor: pointer;
+    background-color: forestgreen;
+}
+
+input:required, textarea:required, select {
+    border-bottom: 3px solid red;
+}
+
+input:required:valid, textarea:required:valid, select:valid {
+    border-bottom: 3px solid forestgreen;
+}
