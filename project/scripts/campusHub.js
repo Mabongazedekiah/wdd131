@@ -9,3 +9,10 @@ hamMenu.addEventListener("click", ()=>{
     hamMenu.classList.toggle("open");
 });
 
+// Tracking number of posts made by user
+const form = document.getElementById("s-form");
+form.addEventListener("submit", ()=> {
+    let nPosts = Number(localStorage.getItem("nPosts")) || 0;
+    nPosts++;
+    localStorage.setItem("nPosts", nPosts);
+});
