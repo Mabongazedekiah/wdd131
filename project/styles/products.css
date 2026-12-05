@@ -9,6 +9,7 @@ div {
 }
 body {
     max-width: 400px;
+    margin: 2rem auto;
 }
 h1, h2 {
     color:  #102D46;
