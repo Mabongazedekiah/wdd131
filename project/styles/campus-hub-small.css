@@ -1,0 +1,60 @@
+/* Mobile View */
+@media screen and (max-width: 700px) {
+    #menu-icon {
+        display: block;
+        position: absolute;
+        top: 40px;
+        right: 50px;
+    }
+
+    
+    #logo-text{
+        position: absolute;
+        top: 30px;
+        font-size: 2rem;
+    }
+
+
+    .navigation li a {
+        display: none;
+        width: 100%;
+        text-align: center;
+        margin: 1rem 0;
+    }
+
+    .navigation li a:hover{
+        background-color: var(--secondary-color);
+        color: var(--surface);
+        padding:.5rem;
+    }
+
+    .navigation {
+        display: block;
+    }
+    header nav li:first-child {
+    margin-right: auto;
+    }
+
+    #lastmodified {
+        display: none;
+    }
+
+    footer nav ul {
+        gap: 1rem;
+    }
+
+    footer img {
+    width: 40px;
+    height: 40px;
+    margin-right: 0.5rem;
+    }
+
+    header, footer {
+    width: 100%;
+    height: auto;
+    }
+     
+    header {
+     padding: 1rem;
+    }
+}
