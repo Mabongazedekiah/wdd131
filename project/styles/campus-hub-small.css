@@ -54,8 +54,19 @@
     height: auto;
     }
      
+    h1 {
+        font-size: 2rem;
+    }
+
+    p{
+        font-size: 1.1rem;
+    }
     header {
      padding: 1rem;
+    }
+
+    #s-logo {
+        font-size: 3rem;
     }
 
     form {
