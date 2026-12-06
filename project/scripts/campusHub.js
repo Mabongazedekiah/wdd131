@@ -16,3 +16,4 @@ form.addEventListener("submit", ()=> {
     nPosts++;
     localStorage.setItem("nPosts", nPosts);
 });
+

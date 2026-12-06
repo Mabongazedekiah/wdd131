@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="styles/campus-hub-small.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <script src="scripts/campushub.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
 </head>
 <body>
     <header>
@@ -34,9 +35,57 @@
     </nav>
     </header>
     <main>
-        
+        <section class="s-container">
+        <span>
+        <h1>Contact Us</h1>
+        <p>Have questions or need support? Reach out to the CampusHub team.</p>
+        </span>
+        <span class="material-symbols-outlined" id="c-chat">
+                chat
+        </span> 
+        </section>
+        <section class="c-contact">
+            <span>
+                <form action="" method="get" id="cform">
+                    <h2>Send Us Message</h2>
+                    <label>Name <input type="text" id="name" name="user" placeholder="Full Name"></label>
+                    <label>Email <input type="email" id="email" name="email" placeholder="Student Email"></label>
+                    <label>Subject <input type="text" id="subject" name="subject" placeholder="Main Concern"></label>
+                    <label>Message <textarea name="message" id="message" placeholder="Tell us your concern..." required></textarea></label>
+                    <input type="submit" value="Send Message">
+                </form>
+            </span>
+            <span class="c-touch">
+                <h2>Get in Touch</h2>
+                <div>
+                    <span class="material-symbols-outlined">
+                    mail
+                    </span>
+                    <h3>Email</h3>
+                    <p>support@campushub.co.ke</p>
+                </div>
+                <div>
+                    <span class="material-symbols-outlined">
+                    call
+                    </span>
+                    <h3>Phone</h3>
+                    <p>+254768103750</p>
+                </div>
+                <div>
+                    <span class="material-symbols-outlined">
+                    location_on
+                    </span>
+                    <h3>Campus Location</h3>
+                    <p>University of Nairobi, Lower Kabete</p>
+                </div>
+            </span>
+        </section>
+        <aside class="about-aside">
+            <h3>Need immediate assistance?</h3>
+            <a href="https://wa.me/+254768103750"><button>Visit Help Center</button></a>
+        </aside>
     </main>
-    <footer>
+    <footer class="about">
         <nav>
             <ul>
                 <li><p>&copy; <span id="current-year"></span> CampusHub. All rights reserved . <span id="lastmodified"></span></p></li>

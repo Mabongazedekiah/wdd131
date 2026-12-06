@@ -22,8 +22,7 @@ body {
 
 #logo {
     color: var(--surface);
-    font-size: 4rem;
-    font-weight: 700;
+    font-size: 5rem;
 }
 
 #logo-text {
@@ -138,6 +137,9 @@ footer nav ul li:first-child {
     padding: 1rem;
  }
 
+ .s-container .material-symbols-outlined {
+    font-size: 5rem;
+ }
  h1 {
     font-size: 3rem;
  }
@@ -146,9 +148,9 @@ footer nav ul li:first-child {
     font-size: 1.5rem;
  }
 
- #s-logo {
+   .navigation #s-logo {
     font-size: 5rem;
-    color: var(--primary-color)
+    color: var(--surface);
  }
 /* form */
 form{
@@ -157,7 +159,6 @@ form{
     border: 2px solid var(--borders);
     padding: 1rem;
     border-radius: 1rem;
-    background-color: var(--surface);
     background-color: var(--background-color);
 }
 
@@ -215,7 +216,7 @@ input:required:valid, textarea:required:valid, select:valid {
 /* About styling */
 #s-grad {
     font-size: 5rem;
-    color: var(--primary-color)
+    color: var(--primary-color);
 }
 
 .objective {
@@ -290,10 +291,41 @@ input:required:valid, textarea:required:valid, select:valid {
     background-color: forestgreen;
 }
 
-#about {
+.about {
     margin-top: .5rem;
 }
 
 .objective p, .reason p, .about-aside p {
     font-size: 1.2rem;
 }
+
+/* Contact Us */
+#c-chat {
+    font-size: 5rem;
+    color: var(--primary-color);
+}
+
+.c-contact {
+    display: flex;
+    justify-content: space-evenly;
+}
+.c-contact form{
+    width: 500px;
+}
+.c-contact form input, .c-contact form textarea{
+    width: 100%;
+}
+.c-touch {
+    border: 2px solid var(--borders);
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--background-color);
+}
+.c-contact .material-symbols-outlined{
+    color: var(--secondary-color);
+    font-size: 3rem;
+}
+.c-touch div{
+    margin: 1rem auto;
+}
+
