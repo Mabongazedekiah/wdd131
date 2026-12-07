@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="styles/campus-hub-small.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <script src="scripts/campushub.js" defer></script>
+    <script src="scripts/marketplace.js" defer></script>
 </head>
 <body>
     <header>
@@ -33,9 +34,42 @@
         </ul>
     </nav>
     </header>
-    <main></main>
-    <footer>
-        
+    <main>
+        <section class="s-container">
+            <span>
+            <h1>Marketplace</h1>
+            <p>Unlock great deals from fellow students.</p>
+            </span>
+            <span class="material-symbols-outlined">
+                shopping_cart
+            </span>
+        </section>
+        <section class="m-category">
+            <select name="m-category" id="m-category">
+                <option selected disabled>Select Category</option>
+                <option value="all-categories">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="furniture">Furniture</option>
+                <option value="stationery">Stationary</option>
+            </select>
+            <button>Search</button>
+        </section>
+        <section class="m-parent">
+
+        </section>
+        <aside class="about-aside">
+            <span class="material-symbols-outlined">
+                brand_awareness
+            </span>
+            <span>
+            <h2>Have something to sell?</h2>
+            <p>List your product on CampusHub.</p>
+            </span>
+            <a href="sell-an-item.html"><button>Sell an Item</button></a>
+        </aside>
+    </main>
+    <footer class="about">
         <nav>
             <ul>
                 <li><p>&copy; <span id="current-year"></span> CampusHub. All rights reserved . <span id="lastmodified"></span></p></li>

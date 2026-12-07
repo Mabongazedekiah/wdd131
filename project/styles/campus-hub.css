@@ -409,3 +409,46 @@ input[type="search"]{
     padding: .2rem;
     border-radius: .5rem;
 }
+
+/* Marketplace */
+.m-category{
+    display: flex;
+    justify-content: space-around;
+}
+.m-category button {
+    width: 20%;
+    background-color: var(--secondary-color);
+    color: var(--surface);
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+.m-category button:hover{
+    background-color: forestgreen;
+}
+.m-parent{
+    width: 80%;
+    margin: 1rem auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.m-parent figure{
+    border: 1px solid var(--borders);
+    box-shadow: 2px 2px 3px rgb(0 0 0/ .1);
+    border-radius: .5rem;
+}
+
+.m-parent figure p{
+    color: var(--secondary-color);
+}
+.m-parent button {
+    background-color: var(--primary-color);
+    color: var(--surface);
+    font-size: 1rem;
+    border-radius: .5rem;
+
+}
+.m-parent img{
+    width: 100%;
+}

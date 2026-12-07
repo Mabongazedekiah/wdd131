@@ -111,22 +111,22 @@ function displayTemples(temples){
 document.getElementById("old").addEventListener("click", ()=> {
     const oldTemples = temples.filter(temple => parseInt(temple.dedicated) < 1900);
     displayTemples(oldTemples);
-})
+});
 
 document.getElementById("new").addEventListener("click", ()=>{
     const newTemples = temples.filter(temple => parseInt(temple.dedicated) > 2000);
     displayTemples(newTemples);
-})
+});
 
 document.getElementById("large").addEventListener("click", ()=>{
     const largeTemples = temples.filter(temple => temple.area > 90000);
     displayTemples(largeTemples);
-})
+});
 
 document.getElementById("small").addEventListener("click", ()=>{
     const smallTemples = temples.filter(temple => temple.area < 10000);
     displayTemples(smallTemples);
-})
+});
 
 document.getElementById("home").addEventListener("click",()=>{displayTemples(temples)});
 
