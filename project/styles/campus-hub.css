@@ -331,7 +331,7 @@ input:required:valid, textarea:required:valid, select:valid {
     margin: 1rem auto;
 }
 
-/* Home Styling */
+/* Index Styling */
 input[type="search"]{
     width: 100%;
     border-radius: 1rem;
@@ -385,7 +385,8 @@ input[type="search"]{
 }
 #f-products img{
     float: left;
-    margin: auto 1rem;
+    margin: auto;
+    width: 100%;
 
 }
 #f-products span{
