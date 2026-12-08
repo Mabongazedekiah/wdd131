@@ -5,9 +5,8 @@
         position: absolute;
         top: 40px;
         right: 3%;
+        z-index: 999;
     }
-
-    
     #logo-text{
         position: absolute;
         top: 30px;

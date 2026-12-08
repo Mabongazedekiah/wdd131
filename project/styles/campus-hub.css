@@ -39,6 +39,7 @@ body {
     font-size: 1.5rem;
     font-weight: 400;
     display: none;
+    z-index: 999;
 }
 
 .open #menu-icon {
@@ -118,6 +119,7 @@ footer nav ul li:first-child {
     font-size: 1.5rem;
     position: absolute;
     visibility: visible;
+    z-index: 1;
 
 }
 
