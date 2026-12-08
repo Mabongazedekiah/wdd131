@@ -240,7 +240,7 @@ function displayProducts(products){
         <p>Ksh ${product.price}</p>
         <button>View Details</button>
         </figcaption>
-        <img src="${product.image}" alt="${product.name}" loading="lazy">
+        <img src="${product.image}" alt="${product.name}" loading="lazy" width="300" height="auto">
         </figure>`
     };
     parent.innerHTML = figure;

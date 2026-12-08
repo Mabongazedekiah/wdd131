@@ -6,9 +6,9 @@
         top: 40px;
         right: 3%;
         z-index: 999;
-        pointer-events: auto;
+        /* pointer-events: auto; */
         /* position:relative; */
-        cursor: alias;
+        /* cursor: alias; */
     }
     #logo-text{
         position: absolute;
