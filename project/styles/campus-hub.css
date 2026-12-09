@@ -125,6 +125,7 @@ footer nav ul li:first-child {
 
 .navigation.open li a {
     display:block;
+    text-align: left;
 }
 
 
