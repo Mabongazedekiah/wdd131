@@ -4,4 +4,4 @@ form.addEventListener("submit" , ()=> {
     nPosts++;
     localStorage.setItem("nPosts", nPosts);
     form.reset();
-})
+});
