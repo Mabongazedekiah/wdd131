@@ -201,7 +201,8 @@ label{
 input[type="submit"] {
     margin: .5rem auto;
     width: 90%;
-    background-color: var(--secondary-color);
+    background-color: var(--primary-color);
+    color: var(--surface);
 }
 
 input[type="submit"]:hover, input[type="submit"]:active{
@@ -234,7 +235,7 @@ input:required:valid, textarea:required:valid, select:valid {
 
 .objective-item {
     border: 1px solid var(--borders);
-    background-color: var(--surface);
+    background-color: var(--background-color);
     border-radius: .5rem;
     padding: .5rem;
     box-shadow: 2px 4px 5px rgb(0 0 0/ .1);
@@ -257,6 +258,7 @@ input:required:valid, textarea:required:valid, select:valid {
     padding: .5rem;
     box-shadow: 2px 4px 5px rgb(0 0 0/ .1);
     padding: 1rem;
+    background-color: var(--background-color);
     
 }
 
@@ -284,8 +286,8 @@ input:required:valid, textarea:required:valid, select:valid {
 }
 
 .about-aside button {
-    background-color: var(--secondary-color);
-    color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--surface);
     padding: .5rem;
     width: 100%;
     border-radius: .5rem;
@@ -345,7 +347,7 @@ input[type="search"]{
     position: relative;
 }
 .s-container #htwo {
-    color: var(--secondary-color);
+    color: var(--primary-color);
     font-size: 2rem;
 }
 .s-container button{
@@ -355,8 +357,8 @@ input[type="search"]{
     padding: 1.2rem;
     border-radius: 1rem; 
     border: none;
-    background-color: var(--secondary-color);
-    color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--surface);
 }
 .categories{
     width: 80%;
@@ -421,8 +423,8 @@ input[type="search"]{
 }
 .m-category button {
     width: 20%;
-    background-color: var(--secondary-color);
-    color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--surface);
     border-radius: 1rem;
     font-size: 1.5rem;
 }
