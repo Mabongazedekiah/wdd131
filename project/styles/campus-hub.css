@@ -377,7 +377,7 @@ input[type="search"]{
     background-color: var(--background-color);
     display: block;
     text-align: center;
-    padding: 1rem auto;
+    padding: 1rem;
 }
 .h-products{
     width: 80%;
