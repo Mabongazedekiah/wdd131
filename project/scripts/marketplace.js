@@ -247,6 +247,7 @@ function displayProducts(products){
 };
 
 displayProducts(products);
+
 const categorySelect = document.getElementById("m-category");
 categorySelect.addEventListener("change", (e) => {
     const category = e.target.value;

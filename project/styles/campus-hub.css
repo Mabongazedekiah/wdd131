@@ -373,7 +373,7 @@ input[type="search"]{
     grid-template-columns: repeat(4, 1fr);
     gap: 1rem;
 }
-.categories div {
+.categories .product {
     background-color: var(--background-color);
     display: block;
     text-align: center;
@@ -394,11 +394,11 @@ input[type="search"]{
     width: 100%;
 
 }
-#f-products span{
+#f-products .caption{
     clear: left;
     text-align: left;
 }
-#f-products div{
+#f-products .featured{
     border: 1px solid var(--borders);
     padding: 1rem;
     border-radius: .5rem;
