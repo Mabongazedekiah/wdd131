@@ -285,7 +285,7 @@ input:required:valid, textarea:required:valid, select:valid {
     border-radius: .5rem;
 }
 
-.about-aside button {
+.about-aside button{
     background-color: var(--primary-color);
     color: var(--surface);
     padding: .5rem;
